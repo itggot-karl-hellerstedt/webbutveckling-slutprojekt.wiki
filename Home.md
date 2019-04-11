@@ -6,3 +6,11 @@ Brainstorma ide och vet vad min sida ska handla om. blev 50% färdig med skisser
 Inge större problem i början av projektet utan kanske att man gav brainstormen lite för mycket tid så att man kunde komma på en rolig ide. Istället för att försöka komma igång med projektet. 
 
 Nästa gång ska jag göra färdigt skisserna. Och börja med inre och yttre layout och fonter på hemsidan
+
+# 2019-04-11
+
+Jag har börjat nu med själva sidan i html och css, inte än med js jag tar det på slutspurten. Jag har gjort en layout för sidan med grid och jag har jobbat på "knappen" eller listan som kommer att visa alla olika TTT man ska kunna välja. Jag fixade även en nedladdad font som jag nu kan använda över hela sajten
+
+Jag fastnade lite för länge på listan och jag började med hover för att lösa det, men jag tänkte att det kommer nog vara min enda js bit av sajten så jag kände att jag måste göra den med hjälp utav js för att få någon js alls in på sajten. 
+
+Nästa gång ska jag jobba med content och tänka ut hur jag ska göra de olika sidorna, ifall de ska vara olika html eller om de kan alla vara i samma bara att de inte syns hela tiden. 
