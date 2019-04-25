@@ -14,3 +14,11 @@ Jag har börjat nu med själva sidan i html och css, inte än med js jag tar det
 Jag fastnade lite för länge på listan och jag började med hover för att lösa det, men jag tänkte att det kommer nog vara min enda js bit av sajten så jag kände att jag måste göra den med hjälp utav js för att få någon js alls in på sajten. 
 
 Nästa gång ska jag jobba med content och tänka ut hur jag ska göra de olika sidorna, ifall de ska vara olika html eller om de kan alla vara i samma bara att de inte syns hela tiden. 
+
+# 2019-04-25
+
+Jag omgjorde drop-down menyn, eftersom den inte riktigt skulle fungera helt och hållet med den jS jag tänkte inplementera
+
+Jag fastnade(som vanligt) på listan som egentligen skulle vara färdig igår. kan ha varit för att jag blev frustrerad att jag i princip behövde arbeta på samma problem som jag gjorde förra lektionen. 
+
+nösta gång ska jag göra färdigt listan helt och hållet, med jS inkluderad
