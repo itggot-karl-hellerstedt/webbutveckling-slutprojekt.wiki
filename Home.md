@@ -22,3 +22,11 @@ Jag omgjorde drop-down menyn, eftersom den inte riktigt skulle fungera helt och 
 Jag fastnade(som vanligt) på listan som egentligen skulle vara färdig igår. kan ha varit för att jag blev frustrerad att jag i princip behövde arbeta på samma problem som jag gjorde förra lektionen. 
 
 nösta gång ska jag göra färdigt listan helt och hållet, med jS inkluderad
+
+# 2019-05-02
+
+Jag försökte fixa jS för den de två olika divarna som ska vsra drop-down menyn. Men fatsnade och gjorde proggrammering resten av lektionen
+
+jS är min eviga Bane när det gäller webbutveckling och det verkar inte fungera med togglingen av jS åå två stycken divar samtidigt.
+
+jag kommer att försöka göra färdigt jS innan jag går till nästa moment av projektet
