@@ -30,3 +30,11 @@ Jag försökte fixa jS för den de två olika divarna som ska vsra drop-down men
 jS är min eviga Bane när det gäller webbutveckling och det verkar inte fungera med togglingen av jS åå två stycken divar samtidigt.
 
 jag kommer att försöka göra färdigt jS innan jag går till nästa moment av projektet
+
+# 2019-05-09
+
+Jag har fixat all jS som ska göras samt så har jag börjat med att göra färdigt min content där jag har både gjort nya divar i index.html filen samt css. 
+
+Ingenting som gick dåligt men det gick rätt segt framåt efter att ha varit fast på ett moment ett så långt tag så gick det segt kreativt sätt med vad jag skulle göra, men annars gick det bra. 
+
+Nästa gång ska jag skapa alla olika html filer och fylla dem med content samt att skräddarsy dem efter desktop
