@@ -38,3 +38,7 @@ Jag har fixat all jS som ska göras samt så har jag börjat med att göra färd
 Ingenting som gick dåligt men det gick rätt segt framåt efter att ha varit fast på ett moment ett så långt tag så gick det segt kreativt sätt med vad jag skulle göra, men annars gick det bra. 
 
 Nästa gång ska jag skapa alla olika html filer och fylla dem med content samt att skräddarsy dem efter desktop
+
+# 2019-05-14
+
+Jag har ficat fördigt alla html filer(TTT) och jag gjorde även en introduktions fil dit man kommer först så att man inte slängs in direkt. Så jag är färdigt med all CSS, HTML och jS. Det ända som behövdes göra är att fylla mitt projekt med content samt att omgöra den lite för desktop. Jag har photoshoppat 20 bilder för mobile men jag har inte anpassat dem för desktop. Vilket är vad jag ska göra nästa gång, även om jag skriver detta på sista dagen så hoppas jag at jag fär chansen att göra färdigt den.  
